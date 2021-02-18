@@ -11,4 +11,4 @@ Vuokaaviota voi täydentää tarvittavilla muuttujilla ja funktioilla. Täydenny
 
 Muuttujien arvoja ohjelman erivaiheissa voi seurata ns. kynätestin avulla. Seuraavassa kuvassa on yhdistetty vuokaavio ja muuttujien asetuskomennot sekä piirretty vanhalla kosmoskynällä muuttujien "reitti" syötteestä lopullisen arvon muodostamiseen.
 
-![Kynätesti](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/blob/main/docs/Drawings/Kyn%C3%A4testi1.png)
+![Muuttujien arvojen seurantaa ](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/blob/main/docs/Drawings/Kyn%C3%A4testi1.png)
