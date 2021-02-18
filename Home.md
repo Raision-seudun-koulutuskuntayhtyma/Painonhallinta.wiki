@@ -1,7 +1,9 @@
-# Tee - testaa ja paranna
+# Testaa, luo ja paranna
 "Hyvin suunniteltu on puoliksi tehty". Näin sanotaan, mutta joskus on tehokkaampaa vain tehdä puolivalmista koodia, testata ja parannella sitä ajan kuluessa. Test Driven Development on ajattelutapa jossa ensin kirjoitetaan tai ajatellaan testiä. Sen läpäisemiseksi kirjoitetaan minimimäärä koodia. Sen jälkeen koodia parannetaan ja ajetaan testit uudelleen. Jos virheitä tulee, kirjoitetaan lisää koodia virheiden estämiseksi tai niiden vaikutusten poistamiseksi. 
 
 ![TDD-ajattelun malli](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/blob/main/docs/Pictures/TDDkaavio.png)
+
+Perinteisemmässä ohjelmointiajattelussa ja arkkitehtuurin suunnittelussa mietitään ensin karkealla tasolla ohjelman logiikkaa ja algoritmeja. Vuokaaviot ovat eräs väline ohjelman toiminnan hahmottelemiseen.
 
 # Vuokaavioita
 ## Sanity.py
