@@ -14,3 +14,7 @@ Muuttujien arvoja ohjelman erivaiheissa voi seurata ns. kynätestin avulla. Seur
 ![Muuttujien arvojen seurantaa ](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/blob/main/docs/Drawings/Kyn%C3%A4testi1.png)
 
 Kuvissa on pyritty käyttämään samaa `syote`-muuttujaa, jonka arvoa on muutettu funktion eri vaiheissa. Jokaisella välivaiheella olisi voinut olla eri niminen muuttuja. Joskus tämä helpottaa ohjelman toiminnan hahmottamista, joskus taas monet muuttujanimet hankaloittavat toiminnan hahmottamista. Pythonin muistinhallinnan kannalta nimeämisellä ei ole merkitystä. Nimeä muuttujat siten kuin sinusta tuntuu luontevalta.
+
+Koodauksen aikana koodia luetaan kriittisesti. Usein huomataan, että koodi ei ole optimaalisen tehokasta ja ohjelmassa tehdään tarpeettomia asioita. Edellisen esimerkin koodia voitaisiin parantaa (refactor) poistamalla tarpeeton pistetarkastus:
+
+![Parannettu vuokaavio](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta/blob/main/docs/Drawings/SanityVuokaavio3.png)
